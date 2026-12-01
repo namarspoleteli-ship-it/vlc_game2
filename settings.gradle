@@ -1,0 +1,2 @@
+rootProject.name = "Street Chaos 3D"
+include ':app'
